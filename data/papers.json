@@ -1,5 +1,24 @@
 [
  {
+  "au": "Ih",
+  "nau": 18,
+  "gist": "We measure eclipse depths of $157^{+18}_{-17}$ ppm and $154^{+54}_{-37}$ ppm for planets b and c, corresponding to 15 $μ$m brightness temperatures of $528^{+39}_{-29}$ K and $625^{+109}_{-79}$ K, both consistent with the dark, bare rock limit.",
+  "id": "2611.17300",
+  "title": "JWST Rocky Worlds DDT Observations of LTT 1445 A b and c in Secondary Eclipse Using MIRI/F1500W",
+  "url": "https://arxiv.org/abs/2611.17300",
+  "published": "2026-11-12",
+  "planets": [
+   "LTT 1445 A b"
+  ],
+  "subject": [
+   "LTT 1445 A b"
+  ],
+  "obs": true,
+  "auto": "flat",
+  "first_seen": "2026-11-16",
+  "ps": "pre"
+ },
+ {
   "au": "Liu",
   "nau": 18,
   "gist": "No significant absorption is detected in the metastable He I $λ1083$ nm triplet during transit, yielding a $3σ$ upper limit of 0.45% on the excess helium absorption depth and supporting previous non-detections that suggest weak ongoing atmospheric escape.",
@@ -135,8 +154,9 @@
   "obs": true,
   "auto": "amb",
   "first_seen": "2026-10-15",
-  "ps": "acc",
-  "j": "A&A"
+  "ps": "pub",
+  "j": "A&A",
+  "doi": "10.1051/0004-6361/202660901"
  },
  {
   "au": "Srivastava",
