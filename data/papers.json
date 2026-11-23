@@ -1,5 +1,24 @@
 [
  {
+  "au": "Triantafillides",
+  "nau": 11,
+  "gist": "This often produces a spectrum that presents itself as a featureless spectrum especially in the near-IR.",
+  "id": "2611.25230",
+  "title": "The SPACE Program IV: Atmospheric Features on the Cold Transiting Sub-Neptune TOI-6478 b",
+  "url": "https://arxiv.org/abs/2611.25230",
+  "published": "2026-11-18",
+  "planets": [
+   "TOI-6478 b"
+  ],
+  "subject": [
+   "TOI-6478 b"
+  ],
+  "obs": true,
+  "auto": "flat",
+  "first_seen": "2026-11-23",
+  "ps": "pre"
+ },
+ {
   "au": "Ih",
   "nau": 18,
   "gist": "We measure eclipse depths of $157^{+18}_{-17}$ ppm and $154^{+54}_{-37}$ ppm for planets b and c, corresponding to 15 $μ$m brightness temperatures of $528^{+39}_{-29}$ K and $625^{+109}_{-79}$ K, both consistent with the dark, bare rock limit.",
